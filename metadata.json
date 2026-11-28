@@ -1,0 +1,6 @@
+{
+  "name": "Guide Ai",
+  "description": "Fast floating overlay assistant with screen vision, multilingual answers, and Hindi/English voice characters.",
+  "requestFramePermissions": ["microphone", "camera", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

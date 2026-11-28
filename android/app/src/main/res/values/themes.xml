@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GuideAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#090E17</item>
+        <item name="android:navigationBarColor">#090E17</item>
+        <item name="colorPrimary">#F4B94B</item>
+        <item name="colorPrimaryDark">#090E17</item>
+        <item name="colorAccent">#F4B94B</item>
+    </style>
+</resources>
